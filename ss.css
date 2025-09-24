@@ -1,0 +1,13 @@
+body{
+    font-family: "algerian";
+    background-image: url('images/kk.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 10px;
+}
+::placeholder{
+    font-family: "algerian";
+}
+select{
+     font-family: "algerian";
+}

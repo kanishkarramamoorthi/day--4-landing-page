@@ -1,0 +1,21 @@
+div{
+display:flex;
+    height: 500px;
+    width: 1400px;
+    margin-left: 2%;
+    font-family:"algerian";
+    font-size: large;
+
+}
+a{
+
+    text-decoration: none;
+    -webkit-text-fill-color:white;
+    
+}
+body{
+    background-image: url('images/hhfhf.jpg');
+background-size: cover;
+background-repeat: no-repeat;
+}
+

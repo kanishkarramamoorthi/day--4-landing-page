@@ -1,0 +1,54 @@
+body {
+
+    background-image: url('../images/pp.jpg');
+    animation: forwards;
+    background-size: cover;
+
+    width: 1000px;
+    font-family: algerian;
+    font-size: large;
+
+
+
+
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    -webkit-text-fill-color: white;
+}
+
+div {
+    background-color: rgba(28, 34, 17, 0.51);
+    background-position-x: center;
+    padding: 1px;
+    color: aliceblue;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 1400px;
+    ;
+    height: 70px;
+    font-family: "algerian";
+    font-size: large
+}
+
+button {
+    text-decoration: none;
+    font-family: algerian;
+    background-color: rgba(30, 30, 205, 0);
+    color: aqua;
+
+
+    border: 0px;
+    font-size: large;
+
+}
+
+a {
+    text-decoration: none;
+    -webkit-text-fill-color: aqua;
+}
+a:hover{
+     -webkit-text-fill-color: white;
+}

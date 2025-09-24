@@ -1,0 +1,18 @@
+body {
+
+    background-image: url('images/tree.png');
+    background-repeat:no-repeat;
+    background-size: cover;
+    color: white;}
+    .ee{
+        height: 100px;
+        
+        border-radius: 100px;
+    }
+    button{
+
+        background-color: RED;
+    }
+    h7{
+        padding: 20px;
+    }
